@@ -1,0 +1,8 @@
+# Claude Priority - Clash / Mihomo 规则（由 Surge/Rules/claude.list 转换）
+# 使用时通过 rule-providers（behavior: classical, format: text）订阅。
+
+# 时区检测 (NTP)
+DST-PORT,123
+
+# 入站IP
+IP-CIDR,153.61.224.0/22,no-resolve
